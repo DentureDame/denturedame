@@ -1,174 +1,226 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kate | Denture Dame </title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kate | Denture Dame — Creator, Advocate &amp; Resource Hub</title>
+  <meta name="description" content="Navigating tooth loss, dentures, or dental implants shouldn't be done alone. Real-life experiences, helpful resources, and product insights from Kate | Denture Dame." />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
+  <!-- Top Navigation -->
   <header class="site-header">
-    <div class="container">
-      <nav class="nav-pill" aria-label="Main Navigation">
-        <a href="index.html" class="active">Home</a>
-        <a href="blog.html">Blog</a>
-        <a href="about.html">About Me</a>
-        <a href="contact.html">Contact</a>
-        <a href="brands.html">Brands</a>
-        <a href="http://www.teethdaddy.com">TeethDaddy</a>
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand-title">Kate | Denture Dame</a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="primaryNav">
+        &#9776; Menu
+      </button>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="primaryNav">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="about.html">About Me</a></li>
+          <li><a href="brands.html">Brands</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="https://teethdaddy.com" target="_blank" rel="noopener">TeethDaddy</a></li>
+        </ul>
       </nav>
     </div>
   </header>
 
-  <main>
-    <!-- Hero Section -->
-    <section>
-      <div class="container">
-        <div class="section-header">
-          <h1>Kate | Denture Dame</h1>
-          <p>Navigating tooth loss, dentures, or dental implants can feel overwhelming, and you shouldn't have to figure it out alone. Denture Dame is dedicated to sharing real-life experiences, helpful resources, and the products that actually make a difference.</p>
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <h1>Kate: Creator, Advocate, and Your Guide to Denture Life.</h1>
+        <p>
+          Navigating tooth loss, dentures, or dental implants shouldn't feel overwhelming or isolating. I share real-life experiences, helpful resources, and honest product insights that actually make a difference.
+        </p>
+        <div class="hero-actions">
+          <a href="#journey" class="btn btn-olive">Start Here: My Journey</a>
+          <a href="brands.html" class="btn btn-brown">Work with Me</a>
         </div>
+      </div>
 
-        <div class="hero-banner">
-          <img src="images/hero-banner.jpg" alt="Denture Dame - A Patient-First Approach">
+      <div class="hero-media">
+        <div class="hero-photo-frame">
+          <img src="images/kate-hero.jpg" alt="Kate from Denture Dame smiling" />
         </div>
+        <div class="social-pills">
+          <a href="https://www.tiktok.com/@denturedame" target="_blank" rel="noopener" class="social-pill">
+            <span class="social-dot"></span> TikTok @denturedame
+          </a>
+          <a href="https://www.instagram.com/denturedame" target="_blank" rel="noopener" class="social-pill">
+            <span class="social-dot"></span> Instagram
+          </a>
+          <a href="https://www.youtube.com/@denturedame" target="_blank" rel="noopener" class="social-pill">
+            <span class="social-dot"></span> YouTube
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
 
-        <p class="disclaimer">Content is based on personal experience for informational purposes only and is not medical advice.</p>
+  <!-- About Kate Section -->
+  <section class="section">
+    <div class="container">
+      <div class="about-card">
+        <div>
+          <span class="section-eyebrow">Creator &amp; Affiliate</span>
+          <h2>About Kate</h2>
+          <p>
+            I'm Kate, creator of Denture Dame and @denturedame across social platforms. Through lived experience and everyday education, I help people navigate tooth loss, dentures, and dental implants with confidence—because dental health is medical, and no one should feel alone in the process.
+          </p>
+          <ul class="about-highlights">
+            <li>Real-life experience from total extractions to All-on-X implants</li>
+            <li>Practical, honest reviews of water flossers and implant-safe essentials</li>
+            <li>Patient-first resources and advocacy updates</li>
+          </ul>
+          <a href="about.html" class="btn btn-brown">More About Kate</a>
+        </div>
+        <div class="about-photo">
+          <img src="images/kate-about.jpg" alt="Kate smiling outdoors" />
+        </div>
+      </div>
+    </div>
+  </section>
 
-        <div class="social-box">
-          <h3>Follow Me</h3>
-          <div class="social-links">
-            <a href="https://instagram.com/denturedame" target="_blank" rel="noopener" class="social-item">
-              <span class="social-icon ig-bg">IG</span>
-              <span>@denturedame</span>
-            </a>
-            <a href="https://tiktok.com/@denturedame" target="_blank" rel="noopener" class="social-item">
-              <span class="social-icon tt-bg">TT</span>
-              <span>@denturedame</span>
-            </a>
-            <a href="https://youtube.com/@denturedame" target="_blank" rel="noopener" class="social-item">
-              <span class="social-icon yt-bg">YT</span>
-              <span>@denturedame</span>
-            </a>
+  <!-- My Dental Journey Section -->
+  <section class="section journey-section" id="journey">
+    <div class="container">
+      <div class="section-header">
+        <h2>My Dental Journey</h2>
+        <p>From total dental failure to toothless, to dentures, and All-on-X dental implants.</p>
+      </div>
+
+      <div class="journey-grid">
+        <article class="journey-card">
+          <span class="stage-badge">Step 1: Toothless</span>
+          <div class="journey-img-wrap">
+            <img src="images/journey-toothless.jpg" alt="Kate during her six months without teeth before dentures" />
           </div>
-        </div>
-      </div>
-    </section>
+          <h3>Toothless</h3>
+          <p>
+            Before getting my dentures and dental implants, I had all my broken, infected, and painful teeth removed and went completely toothless for 6 months while healing.
+          </p>
+        </article>
 
-    <!-- About Preview -->
-    <section>
-      <div class="container">
-        <div class="split-grid">
-          <div class="split-content">
-            <h2>About Kate</h2>
-            <p>I'm Kate, creator of Denture Dame and owner of social accounts @DentureDame. Through lived experience and education, I help people navigate dental care with confidence, because dental health is medical, and no one should feel alone in the process.</p>
-            <a href="about.html" class="btn btn-outline">Learn More</a>
+        <article class="journey-card">
+          <span class="stage-badge">Step 2: Dentures</span>
+          <div class="journey-img-wrap">
+            <img src="images/journey-dentures.jpg" alt="Kate holding her removable dentures" />
           </div>
-          <div>
-            <img src="images/kate-about.jpg" alt="Kate smiling outdoors">
+          <h3>Dentures</h3>
+          <p>
+            After 6 months of healing from extractions, I got my dentures and wore removable prosthetics for a year while learning how to eat, speak, and adjust.
+          </p>
+        </article>
+
+        <article class="journey-card">
+          <span class="stage-badge">Step 3: All-on-X Implants</span>
+          <div class="journey-img-wrap">
+            <img src="images/journey-implants.jpg" alt="Kate smiling with her All-on-X zirconia dental implants" />
           </div>
-        </div>
+          <h3>All-on-X Dental Implants</h3>
+          <p>
+            After a rough year of living in dentures, I made the decision to get All-on-4 on top and All-on-5 on the bottom—traditional titanium dental implants with zirconia arches.
+          </p>
+        </article>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- Dental Journey -->
-    <section id="journey">
-      <div class="container">
-        <div class="section-header">
-          <h2>My Dental Journey</h2>
-          <p>From Total Dental Failure, to Toothless, to Dentures, and All-on-X Dental Implants!</p>
-        </div>
-
-        <div class="cards-3">
-          <article class="card">
-            <img src="images/journey-toothless.jpg" alt="Kate before dentures">
-            <div class="card-body">
-              <h3>Toothless</h3>
-              <p>Before getting my dentures and dental implants, I had all my broken, infected, and painful teeth removed and went completely toothless for 8 months before getting my dentures.</p>
-            </div>
-          </article>
-
-          <article class="card">
-            <img src="images/journey-dentures.jpg" alt="Kate holding removable dentures">
-            <div class="card-body">
-              <h3>Dentures</h3>
-              <p>After 8 months of healing from extractions, I got my dentures and wore removable dentures for a year before transitioning to full All-on-X dental implants.</p>
-            </div>
-          </article>
-
-          <article class="card">
-            <img src="images/journey-implants.jpg" alt="Kate with All-on-X dental implants">
-            <div class="card-body">
-              <h3>All-on-X Dental Implants</h3>
-              <p>After a rough year of being in dentures, I made the decision to get All-on-X (6 on top, 5 on the bottom) traditional titanium dental implants with zirconia arches.</p>
-            </div>
-          </article>
-        </div>
+  <!-- Popular Posts Section -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">My Blog</span>
+        <h2>Popular Posts</h2>
       </div>
-    </section>
 
-    <!-- Popular Posts -->
-    <section>
-      <div class="container">
-        <div class="section-header">
-          <span class="eyebrow">My Blog</span>
-          <h2>Popular Posts</h2>
-        </div>
-
-        <div class="blog-list">
-          <article class="blog-card">
-            <img src="images/post-medicaid.jpg" alt="Medicaid Dental Bill H.R. 9831">
-            <div class="blog-card-body">
-              <div class="blog-meta">August 15, 2026</div>
-              <h3><a href="post-medicaid.html">H.R. 9831: The Bill That Could Finally Make Adult Dental Care a Real Part of Medicaid</a></h3>
-              <p>If you've ever had to choose between paying rent and fixing a broken tooth, you already understand the problem this bill is trying to solve. Right now, whether an adult on Medicaid can get dental care depends almost entirely on which state they live in.</p>
-              <div><a href="post-medicaid.html" class="btn btn-outline">Read Post</a></div>
+      <div class="posts-list">
+        <article class="post-card">
+          <div class="post-thumb">
+            <img src="images/post-medicaid.jpg" alt="H.R. 9831 Adult Dental Care Medicaid legislation" />
+          </div>
+          <div class="post-body">
+            <div>
+              <div class="post-meta">August 18, 2026 &bull; Policy &amp; Advocacy</div>
+              <h3>H.R. 9831: The Bill That Could Finally Make Adult Dental Care a Real Part of Medicaid</h3>
+              <p>
+                If you've ever had to choose between paying rent and fixing a broken tooth, you already understand the problem this bill is trying to solve. Right now, whether an adult on Medicaid can get dental care depends almost entirely on which state they live in.
+              </p>
             </div>
-          </article>
+            <a href="blog.html#hr-9831" class="btn btn-outline">Read Post</a>
+          </div>
+        </article>
 
-          <article class="blog-card">
-            <img src="images/post-eating.jpg" alt="Eating with Dentures Guide">
-            <div class="blog-card-body">
-              <div class="blog-meta">March 20, 2026</div>
-              <h3><a href="post-eating.html">Eating with Dentures: A Complete Guide to Reclaiming the Joy of Food</a></h3>
-              <p>Getting dentures is a major life transition, and one of the most common questions people have is remarkably simple: Can I still eat the foods I love? The honest answer is yes, with patience, practice, and a little know-how.</p>
-              <div><a href="post-eating.html" class="btn btn-outline">Read Post</a></div>
+        <article class="post-card">
+          <div class="post-thumb">
+            <img src="images/post-eating.jpg" alt="Kate taking a bite of an apple while learning to eat with dentures" />
+          </div>
+          <div class="post-body">
+            <div>
+              <div class="post-meta">March 20, 2026 &bull; Denture Living</div>
+              <h3>Eating with Dentures: A Complete Guide to Reclaiming the Joy of Food</h3>
+              <p>
+                Getting dentures is a major life transition, and one of the most common questions people have is remarkably simple: Can I still eat the foods I love? The honest answer is yes—with patience, practice, and a little know-how.
+              </p>
             </div>
-          </article>
-        </div>
+            <a href="blog.html#eating-with-dentures" class="btn btn-outline">Read Post</a>
+          </div>
+        </article>
       </div>
-    </section>
-  </main>
+    </div>
+  </section>
 
+  <!-- Footer -->
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
-        <div>
-          <h4>Denture Dame</h4>
-          <p>Denture Dame is dedicated to helping patients navigate tooth loss, implants, and dental health with clarity and dignity. Denture Dame provides patient advocacy and informational content and does not offer medical advice or treatment.</p>
+        <div class="footer-brand">
+          <h3>Kate | Denture Dame</h3>
+          <p>
+            Dedicated to helping people navigate tooth loss, dentures, and dental implants with clarity and dignity. Content creator, patient advocate, and affiliate marketer.
+          </p>
         </div>
-        <div>
-          <h4>Navigate</h4>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
           <ul>
             <li><a href="index.html">Home</a></li>
+            <li><a href="blog.html">Blog Posts</a></li>
             <li><a href="about.html">About Me</a></li>
-            <li><a href="brands.html">Brands</a></li>
-            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#journey">My Dental Journey</a></li>
+            <li><a href="https://teethdaddy.com" target="_blank" rel="noopener">TeethDaddy.com</a></li>
           </ul>
         </div>
-        <div>
-          <h4>Resources</h4>
+
+        <div class="footer-col">
+          <h4>Partnerships &amp; Contact</h4>
           <ul>
-            <li><a href="blog.html">Blog Posts</a></li>
-            <li><a href="index.html#journey">My Dental Journey</a></li>
-            <li><a href="mailto:TheDentureDame@gmail.com">TheDentureDame@gmail.com</a></li>
+            <li><a href="brands.html">Brand Partnerships</a></li>
+            <li><a href="contact.html">Contact Page</a></li>
+            <li><a href="mailto:Thedenturedame@gmail.com">Thedenturedame@gmail.com</a></li>
           </ul>
         </div>
       </div>
-      <div class="copyright">Copyright &copy; 2026 | Kate &ndash; Denture Dame</div>
+
+      <p class="footer-disclaimer">
+        Content is based on personal experience for informational and educational purposes only and is not medical or dental advice. Always consult a licensed dental professional regarding your care. Some links may be affiliate links.
+      </p>
     </div>
   </footer>
 
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const primaryNav = document.getElementById('primaryNav');
+
+    menuToggle.addEventListener('click', () => {
+      const isOpen = primaryNav.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', isOpen);
+    });
+  </script>
 </body>
 </html>
